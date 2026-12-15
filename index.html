@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Purrday — A little cat for your big plans</title>
+    <meta
+      name="description"
+      content="Plan your day, build habits and focus with a little cat. Purrday is a free offline Android planner with no AI, ads or account."
+    />
+    <link rel="icon" href="media/purrday-icon.png" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="site.js"></script>
+  </head>
+  <body id="home">
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <symbol id="android" viewBox="0 0 32 24">
+          <path
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            d="M9 9 5 2M23 9 27 2"
+          />
+          <path
+            fill="currentColor"
+            fill-rule="evenodd"
+            d="M1 21a15 15 0 0 1 30 0zm7-6a1.6 1.6 0 1 0 3.2 0A1.6 1.6 0 1 0 8 15m13 0a1.6 1.6 0 1 0 3.2 0A1.6 1.6 0 1 0 21 15"
+          />
+        </symbol>
+        <symbol id="down" viewBox="0 0 24 24">
+          <path
+            d="M12 3v16m-6-6 6 6 6-6M4 21h16"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            fill="none"
+          />
+        </symbol>
+      </defs>
+    </svg>
+    <header class="wrap">
+      <a class="brand" href="#home"
+        ><img src="media/purrday-icon.png" alt="" />Purrday</a
+      >
+      <nav id="nav">
+        <a href="#tour">App tour</a><a href="#features">Features</a
+        ><a href="#faq">FAQs</a><a href="#developer">Developer</a>
+      </nav>
+      <button class="pill small" data-get>
+        <svg><use href="#down" /></svg>Download
+      </button>
+      <button
+        class="menu"
+        aria-controls="nav"
+        aria-expanded="false"
+        aria-label="Menu"
+      >
+        ☰
+      </button>
+    </header>
+    <main>
+      <section class="hero wrap">
+        <div class="copy">
+          <h1>
+            A little cat for<br />your
+            <span
+              >big plans.<svg
+                viewBox="0 0 380 25"
+                aria-hidden="true"
+                preserveAspectRatio="none"
+              >
+                <path
+                  d="M5 20 Q143 -4 375 13 Q152 9 60 23"
+                  fill="#ff9974"
+                  stroke="#ff9974"
+                  stroke-width="5"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                /></svg
+            ></span>
+          </h1>
+          <p>
+            Plan your day, stay focused, and build habits with a little cat by
+            your side.
+          </p>
+          <button class="pill" data-get>
+            <svg><use href="#android" /></svg>Download for Android
+          </button>
+          <div class="perks">
+            Free <i></i> Works offline <i></i> No AI distractions
+          </div>
+        </div>
+        <div class="art">
+          <svg class="scene" viewBox="0 0 640 620" aria-hidden="true">
+            <path
+              fill="#ffdac5"
+              d="M14 341C-2 147 220 10 380 51S667 236 609 416 327 615 191 565 24 469 14 341"
+            />
+            <g
+              stroke="#242123"
+              stroke-width="3"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path
+                fill="#ffd764"
+                d="M36 140Q41 172 62 175Q41 178 38 208Q31 178 11 176Q34 169 36 140Z"
+              />
+              <path
+                fill="#ffd764"
+                d="M586 444Q590 471 609 473Q588 478 585 502Q579 477 562 474Q582 468 586 444Z"
+              />
+              <path
+                fill="#fffaf2"
+                d="M615 410Q618 425 629 428Q616 430 614 443Q611 429 601 428Q613 424 615 410Z"
+              />
+              <path
+                transform="translate(-10 -15)"
+                fill="#ff987d"
+                d="M503 73C475 38 530 22 526 63C557 23 582 74 513 97Z"
+              />
+              <path
+                fill="none"
+                stroke-width="5"
+                d="M79 489l-25 16m42 1-14 25M613 153l17-14m-16 37 22-3"
+              />
+            </g>
+          </svg>
+          <div class="phone back">
+            <img
+              src="media/Walk.png"
+              alt="Miso walking above a running focus timer"
+            />
+          </div>
+          <div class="phone front">
+            <img
+              src="media/Today.png"
+              alt="Today's plan, with Miso, a sketching session and daily habits"
+            />
+          </div>
+        </div>
+      </section>
+      <section id="tour">
+        <div class="wrap">
+          <h2>A day with Purrday</h2>
+          <div class="tabs" aria-label="App screens"></div>
+          <div class="showcase">
+            <div class="demo">
+              <div class="phone">
+                <img id="screen" alt="" src="media/Today.png" />
+              </div>
+            </div>
+            <div class="description" aria-live="polite">
+              <h3></h3>
+              <p></p>
+              <p></p>
+              <div class="controls">
+                <button aria-label="Previous screen">←</button><span></span
+                ><button aria-label="Next screen">→</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="features" class="wrap space">
+        <h2>Made for quiet focus</h2>
+        <div class="grid">
+          <article>
+            <b>01</b>
+            <h3>Just you and your cat</h3>
+            <p>
+              No AI assistant to distract you or rewrite your plans. Choose your
+              cat’s name, tap for a little gesture, or turn off remarks and
+              reduce motion.
+            </p>
+          </article>
+          <article>
+            <b>02</b>
+            <h3>A meow when it matters</h3>
+            <p>
+              Pick a 7, 8 or 9 AM habit summary. Get reminders for timed plans,
+              breaks and your journal. Choose a sound or keep things silent.
+            </p>
+            <div class="sounds">
+              <button data-sound="meow">▶ Meow</button
+              ><button data-sound="chirp">▶ Chirp</button>
+            </div>
+          </article>
+          <article>
+            <b>03</b>
+            <h3>On your home screen</h3>
+            <p>
+              Resize the Today, Focus and Habits widgets. See what’s next, check
+              your timer, or tap a habit to log it without opening the app.
+            </p>
+          </article>
+          <article>
+            <b>04</b>
+            <h3>Look back on your week</h3>
+            <p>
+              Open Weekly review from your profile to see completed tasks, focus
+              time, habit progress and recorded moods together.
+            </p>
+          </article>
+          <article>
+            <b>05</b>
+            <h3>Your day stays yours</h3>
+            <p>
+              Purrday runs offline without an account. Plans and journal entries
+              live on your phone. Export a local JSON copy from your profile.
+            </p>
+          </article>
+          <article>
+            <b>06</b>
+            <h3>After hours</h3>
+            <p>
+              Follow your phone’s theme or choose light or dark. When the lights
+              go out, your black cat turns white so you can still see every
+              step.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section id="faq" class="space">
+        <div class="narrow">
+          <h2>Frequently asked questions</h2>
+          <details>
+            <summary>Is Purrday free?</summary>
+            <p>
+              Yes. All features are free, with no ads or subscriptions. Buying
+              the developer a coffee is optional.
+            </p>
+          </details>
+          <details>
+            <summary>How do I install it?</summary>
+            <p>
+              Purrday is available as an ARM64 Android APK.
+              <button class="text" data-get>View the download details</button>
+              and open the downloaded file on your phone. Android may ask you to
+              allow installs from your browser. There’s no iPhone version yet.
+            </p>
+          </details>
+          <details>
+            <summary>Does Purrday use AI?</summary>
+            <p>
+              No. You choose what to work on. The cat’s gestures, short remarks
+              and break facts are built into the app.
+            </p>
+          </details>
+          <details>
+            <summary>Does the timer block other apps?</summary>
+            <p>
+              No. It’s a visual companion. Start from a task or choose a free
+              focus session. Slide left to cancel, and your cat will run off
+              until you return.
+            </p>
+          </details>
+          <details>
+            <summary>Can I connect my calendar?</summary>
+            <p>
+              Yes. Open your profile, choose Android calendars and grant access.
+              Selected events appear alongside your plans. Calendar access is
+              read-only and optional.
+            </p>
+          </details>
+          <details>
+            <summary>How do I set up reminders and widgets?</summary>
+            <p>
+              Under Profile → Notifications, allow notifications, choose your
+              reminders and send a test. If prompted, allow precise alarms for
+              timely delivery. Under Home screen widgets, tap one to add it.
+              Long-press it on your home screen to resize.
+            </p>
+          </details>
+          <details>
+            <summary>Will my data sync to another phone?</summary>
+            <p>
+              No. Purrday stores data locally. Export a copy before uninstalling
+              or changing phones. The file includes personal journal entries, so
+              keep it private. There’s no automatic restore.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section id="developer" class="wrap space">
+        <div>
+          <h2>Hi, I’m Moksh Joshi.</h2>
+          <p>
+            I made Purrday. Have an idea or found a bug? Send me a note at
+            <a href="mailto:mokshjoshi377@gmail.com">mokshjoshi377@gmail.com</a
+            >.
+          </p>
+          <div class="social">
+            <a href="https://www.instagram.com/frmojo/">Instagram · @frmojo ↗</a
+            ><a href="https://github.com/mojojojofr">GitHub · @mojojojofr ↗</a>
+          </div>
+        </div>
+        <div class="coffee">
+          <div>
+            <h3>Buy me a coffee</h3>
+            <p>
+              If you like Purrday, every little contribution helps me make it
+              better.
+            </p>
+            <button class="text" id="copy">Copy UPI ID</button
+            ><span role="status"></span>
+          </div>
+          <div>
+            <div class="qr">
+              <img
+                loading="lazy"
+                src="media/upi.png"
+                alt="Scan to pay Moksh Joshi using UPI"
+              />
+            </div>
+            <strong>mokshjoshi377@oksbi</strong>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a class="brand" href="#home"
+        ><img src="media/purrday-icon.png" alt="" />Purrday</a
+      ><span>Android · v1.0.1</span><a href="#home">Back to top ↑</a>
+    </footer>
+    <dialog aria-labelledby="dl">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <h3 id="dl">Purrday for Android</h3>
+      <p>Version 1.0.1 · ARM64 · 50 MB</p>
+      <p>
+        This APK is a test build signed with an Android debug certificate. It’s
+        distributed directly by Moksh Joshi. Only install it if you trust the
+        source.
+      </p>
+      <a class="pill" href="https://github.com/mojojojofr/Purrday/releases/download/v1.0.1/Purrday-1.0.1-arm64.apk" download
+        ><svg><use href="#down" /></svg>Download APK</a
+      >
+    </dialog>
+  </body>
+</html>
